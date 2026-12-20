@@ -1,0 +1,16 @@
+torch==2.7.1
+torchaudio==2.7.1
+torchvision==0.22.1
+speechbrain==1.0.3
+huggingface-hub==0.36.0
+numpy==2.5.2
+timm==1.0.30
+torchinfo==1.8.0
+typeguard==4.6.0
+librosa==1.0.0
+soxr==1.1.0
+h5py==3.16.0
+scipy==1.18.1
+pyworld==0.3.5
+tqdm==4.70.1
+deepvision-toolkit @ git+https://github.com/y-otn/deepvision.git@18ddf44c3924655622632cfa57018b918fc24d72
